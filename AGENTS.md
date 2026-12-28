@@ -9,6 +9,9 @@ Source of truth is `bagcheck/`; the game loads a copy from `Windower4/addons/bag
 - `LIVE=1` adds one real request with a bad key. Needs LuaSocket and LuaSec for Lua 5.1
   (Fedora: `lua5.1-socket`, `lua5.1-sec`; can be unpacked and pointed to with LUA_PATH/LUA_CPATH).
 - Deploy: `cp bagcheck/*.lua bagcheck/cacert.pem "$WINDOWER_DIR/addons/bagcheck/"` (keeps `data/`), then `//lua reload bagcheck` in game.
+- Release zip (from committed files only, so `data/` cannot leak):
+  `git archive --format=zip --prefix=bagcheck/ --add-file=README.md --add-file=LICENSE -o bagcheck-X.Y.Z.zip HEAD:bagcheck`.
+  Tag `vX.Y.Z` to match `_addon.version`.
 
 ## Layout
 

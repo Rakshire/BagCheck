@@ -19,7 +19,8 @@ BagCheck only reads your inventory. It never moves, trades or sells anything.
 
 ## Install
 
-1. Copy the `bagcheck` folder into `Windower4/addons/`.
+1. Download `bagcheck-<version>.zip` from the [latest release](https://github.com/Rakshire/BagCheck/releases/latest)
+   and extract it into `Windower4/addons/`, so you have `Windower4/addons/bagcheck/bagcheck.lua`.
 2. In game, run `//lua load bagcheck`.
 
 To load it every time, add `lua load bagcheck` to `Windower4/scripts/init.txt`.
